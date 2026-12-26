@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://different-items-219799.framer.app/sitemap.xml
